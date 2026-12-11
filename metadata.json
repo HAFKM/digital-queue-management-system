@@ -1,0 +1,6 @@
+{
+  "name": "VitalQueue — Health Camp DQMS",
+  "description": "Digital Queue Management System for Health Camps with live WebSocket sync, QR check-in, priority triage, and queueing analytics.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
